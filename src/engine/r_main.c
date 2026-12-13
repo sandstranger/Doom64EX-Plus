@@ -42,6 +42,7 @@
 #include "gl_draw.h"
 #include "w_wad.h"
 #include "dgl.h"
+#include "gl_astc.h"
 
 lumpinfo_t* lumpinfo;
 int             skytexture;
@@ -451,6 +452,10 @@ void R_PrecacheLevel(void) {
 
 	GL_SetDefaultCombiner();
 	I_ShaderBind();
+
+#ifdef DOOM64_ASTC
+	GL_AstcLevelLoaded();
+#endif
 }
 
 //
