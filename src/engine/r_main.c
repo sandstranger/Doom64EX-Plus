@@ -810,8 +810,6 @@ void R_RenderPlayerView(player_t* player) {
 //
 
 void R_RegisterCvars(void) {
-	CVAR_EXTERNAL(r_skybox);	// (r_sky.c; unregistered since the 5.0 update: the flat sky could not be chosen)
-	CON_CvarRegister(&r_skybox);
 	CON_CvarRegister(&r_fov);
     CON_CvarRegister(&r_fillmode);
 	CON_CvarRegister(&r_fog);
